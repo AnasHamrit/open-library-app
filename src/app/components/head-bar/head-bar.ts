@@ -1,11 +1,12 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-head-bar',
-  imports: [],
   templateUrl: './head-bar.html',
-  styleUrl: './head-bar.css',
+  styleUrls: ['./head-bar.css'],
+  standalone: true
 })
-export class HeadBar {
-
+export class HeadBarComponent {
+  @Input() title: string = ''; // le titre est reçu du parent
 }
+

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { HeadBar } from './head-bar';
+import { HeadBarComponent } from './head-bar';
 
 describe('HeadBar', () => {
-  let component: HeadBar;
-  let fixture: ComponentFixture<HeadBar>;
+  let component: HeadBarComponent;
+  let fixture: ComponentFixture<HeadBarComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [HeadBar]
+      imports: [HeadBarComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(HeadBar);
+    fixture = TestBed.createComponent(HeadBarComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });

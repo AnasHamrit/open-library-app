@@ -1,1 +1,9 @@
-<p>book-list works!</p>
+<div class="book-list">
+  <div class="book-item" *ngFor="let book of booksList">
+    <a [routerLink]="['/book', getBookId(book.key)]">
+      <img *ngIf="book.cover_id" [src]="getCoverUrl(book.cover_id)" alt="{{ book.title }}">
+      <h3>{{ book.title }}</h3>
+    </a>
+  </div>
+</div>
+

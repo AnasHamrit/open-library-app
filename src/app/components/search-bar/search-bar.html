@@ -1,1 +1,11 @@
-<p>search-bar works!</p>
+<div class="search-bar">
+  <div class="search-field">
+    <input type="text" placeholder="Rechercher par titre" [(ngModel)]="title">
+    <button (click)="onSearchTitle()">Rechercher</button>
+  </div>
+
+  <div class="search-field">
+    <input type="number" placeholder="Rechercher par année" [(ngModel)]="year">
+    <button (click)="onSearchYear()">Rechercher</button>
+  </div>
+</div>
